@@ -1,0 +1,84 @@
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(135deg, #f7e8ff, #e0f7fa);
+    color: #333;
+}
+
+.container {
+    max-width: 800px;
+    margin: 40px auto;
+    padding: 20px;
+}
+
+.card {
+    background: white;
+    padding: 25px;
+    border-radius: 20px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+    margin-bottom: 30px;
+    text-align: center;
+}
+
+h1, h2 {
+    text-align: center;
+}
+
+button {
+    display: block;
+    width: 80%;
+    margin: 10px auto;
+    padding: 12px;
+    border: none;
+    border-radius: 12px;
+    background: #d0c4ff;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #bbaeff;
+    transform: scale(1.03);
+}
+
+.result-card {
+    background: #f3f0ff;
+    margin: 15px auto;
+    padding: 15px;
+    border-radius: 12px;
+    max-width: 90%;
+}
+
+.section {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    margin-top: 20px;
+}
+
+.section img {
+    width: 120px;
+    border-radius: 12px;
+}
+
+@media (max-width: 600px) {
+    .section {
+        flex-direction: column;
+    }
+}
+
+.progress-container {
+    background: #e0e0e0;
+    border-radius: 12px;
+    overflow: hidden;
+    margin: 20px auto;
+    height: 20px;
+    width: 80%;
+}
+
+.progress-bar {
+    height: 100%;
+    width: 0;
+    background: #bbaeff;
+    transition: width 0.5s ease;
+}
